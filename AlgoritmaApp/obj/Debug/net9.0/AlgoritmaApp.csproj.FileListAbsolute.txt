@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\bin\Debug\net9.0\AlgoritmaApp.exe
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\bin\Debug\net9.0\AlgoritmaApp.deps.json
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\bin\Debug\net9.0\AlgoritmaApp.runtimeconfig.json
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\bin\Debug\net9.0\AlgoritmaApp.dll
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\bin\Debug\net9.0\AlgoritmaApp.pdb
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\AlgoritmaApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\AlgoritmaApp.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\AlgoritmaApp.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\AlgoritmaApp.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\AlgoritmaApp.dll
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\refint\AlgoritmaApp.dll
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\AlgoritmaApp.pdb
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\AlgoritmaApp.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\algoritma\AlgoritmaApp\obj\Debug\net9.0\ref\AlgoritmaApp.dll
